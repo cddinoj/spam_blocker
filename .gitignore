@@ -1,0 +1,64 @@
+# Flutter
+**/Flutter/build/
+**/build/
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/ephemeral/
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GeneratedPluginRegistrant.*
+**/macos/Flutter/GeneratedPluginRegistrant.*
+**/macos/Flutter/ephemeral/
+**/macos/Flutter/flutter_export_environment.sh
+**/macos/Runner/GeneratedPluginRegistrant.*
+
+# Coverage
+coverage/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+*.swo
+
+# Android
+**/android/key.properties
+**/android/.gradle/
+**/android/local.properties
+**/android/gradle/wrapper/gradle-wrapper.jar
+
+# iOS
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Flutter.podspec
+
+# macOS
+**/macos/Pods/
+**/macos/.symlinks/
+**/macos/Flutter/Flutter.podspec
+
+# Web
+**/web/.dart_tool/
+
+# Dart
+.dart_tool/
+.packages
+.pub/
+build/
+*.js_
+*.js.deps
+*.js.map
+*.mjs.map
+*.mjs.deps
+
+# Symbolication
+app.*.map
+*.symbols
+
+# OS Files
+.DS_Store
+Thumbs.db
